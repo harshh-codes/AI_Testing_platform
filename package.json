@@ -1,0 +1,27 @@
+{
+  "name": "ai-testing-platform",
+  "version": "1.0.0",
+  "description": "Universal Enterprise AI-Driven Automated Testing Platform for Any Software Application",
+  "main": "bin/ai-test-cli.js",
+  "bin": {
+    "ai-test": "bin/ai-test-cli.js"
+  },
+  "scripts": {
+    "start": "node bin/ai-test-cli.js",
+    "test:target": "node bin/ai-test-cli.js --target http://localhost:5173",
+    "dashboard": "node dashboard/server.js",
+    "demo": "node examples/sample-target-app.js"
+  },
+  "keywords": [
+    "ai-testing",
+    "automated-testing",
+    "playwright",
+    "git-impact-analysis",
+    "self-healing-locators",
+    "root-cause-analysis",
+    "software-agnostic"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT",
+  "dependencies": {}
+}

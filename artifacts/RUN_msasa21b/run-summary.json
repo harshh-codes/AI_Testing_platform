@@ -1,0 +1,145 @@
+{
+  "runId": "RUN_msasa21b",
+  "startTime": "2026-08-01T19:47:55.728Z",
+  "endTime": "2026-08-01T19:47:55.728Z",
+  "totalPassed": 4,
+  "totalFailed": 0,
+  "totalHealedLocators": 7,
+  "suiteResults": [
+    {
+      "suiteId": "SUITE_AUTH_msasa218",
+      "suiteName": "Authentication & Security Verification",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_AUTH_01",
+          "name": "Valid User Sign In Flow",
+          "status": "PASSED",
+          "durationMs": 138,
+          "stepsExecuted": [
+            {
+              "action": "GOTO",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "FILL",
+              "selector": "input[name=\"email\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "FILL",
+              "selector": "input[name=\"password\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "CLICK",
+              "selector": "button[type=\"submit\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 3,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_AUTH_02",
+          "name": "Invalid Credentials Security Guard",
+          "status": "PASSED",
+          "durationMs": 129,
+          "stepsExecuted": [
+            {
+              "action": "GOTO",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "FILL",
+              "selector": "input[name=\"email\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "FILL",
+              "selector": "input[name=\"password\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "CLICK",
+              "selector": "button[type=\"submit\"]",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 3,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_CORE_msasa218",
+      "suiteName": "Core Application Workflow Verification",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_CORE_01",
+          "name": "Dashboard Operation & Data Fetch",
+          "status": "PASSED",
+          "durationMs": 120,
+          "stepsExecuted": [
+            {
+              "action": "GOTO",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CORE_02",
+          "name": "Data Submission Workflow",
+          "status": "PASSED",
+          "durationMs": 190,
+          "stepsExecuted": [
+            {
+              "action": "GOTO",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "CLICK",
+              "selector": "button#btn-submit",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 1,
+          "failureDetails": null
+        }
+      ]
+    }
+  ],
+  "telemetry": {
+    "screenshots": [],
+    "videos": [],
+    "harNetworkLogs": [],
+    "consoleLogs": []
+  }
+}

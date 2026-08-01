@@ -1,0 +1,118 @@
+[
+  {
+    "id": "SUITE_AUTH_msasa218",
+    "name": "Authentication & Security Verification",
+    "module": "Security & Access Control",
+    "type": "SECURITY_AND_FUNCTIONAL",
+    "scenarios": [
+      {
+        "id": "TC_AUTH_01",
+        "name": "Valid User Sign In Flow",
+        "route": "/login",
+        "targetApi": "POST /api/auth/login",
+        "steps": [
+          {
+            "action": "GOTO",
+            "target": "/login"
+          },
+          {
+            "action": "FILL",
+            "selector": "input[name=\"email\"]",
+            "value": "user@example.com"
+          },
+          {
+            "action": "FILL",
+            "selector": "input[name=\"password\"]",
+            "value": "Password@123"
+          },
+          {
+            "action": "CLICK",
+            "selector": "button[type=\"submit\"]"
+          },
+          {
+            "action": "EXPECT_RESPONSE_STATUS",
+            "expectedStatus": 200
+          }
+        ],
+        "hash": "a0b17eda0fae"
+      },
+      {
+        "id": "TC_AUTH_02",
+        "name": "Invalid Credentials Security Guard",
+        "route": "/login",
+        "targetApi": "POST /api/auth/login",
+        "steps": [
+          {
+            "action": "GOTO",
+            "target": "/login"
+          },
+          {
+            "action": "FILL",
+            "selector": "input[name=\"email\"]",
+            "value": "user@example.com"
+          },
+          {
+            "action": "FILL",
+            "selector": "input[name=\"password\"]",
+            "value": "WrongPass"
+          },
+          {
+            "action": "CLICK",
+            "selector": "button[type=\"submit\"]"
+          },
+          {
+            "action": "EXPECT_RESPONSE_STATUS",
+            "expectedStatus": 401
+          }
+        ],
+        "hash": "d884802b5079"
+      }
+    ]
+  },
+  {
+    "id": "SUITE_CORE_msasa218",
+    "name": "Core Application Workflow Verification",
+    "module": "Core Features",
+    "type": "FUNCTIONAL",
+    "scenarios": [
+      {
+        "id": "TC_CORE_01",
+        "name": "Dashboard Operation & Data Fetch",
+        "route": "/dashboard",
+        "targetApi": "GET /api/user/profile",
+        "steps": [
+          {
+            "action": "GOTO",
+            "target": "/dashboard"
+          },
+          {
+            "action": "EXPECT_RESPONSE_STATUS",
+            "expectedStatus": 200
+          }
+        ],
+        "hash": "4f1b2976bbf5"
+      },
+      {
+        "id": "TC_CORE_02",
+        "name": "Data Submission Workflow",
+        "route": "/dashboard",
+        "targetApi": "POST /api/data/submit",
+        "steps": [
+          {
+            "action": "GOTO",
+            "target": "/dashboard"
+          },
+          {
+            "action": "CLICK",
+            "selector": "button#btn-submit"
+          },
+          {
+            "action": "EXPECT_RESPONSE_STATUS",
+            "expectedStatus": 200
+          }
+        ],
+        "hash": "750e0e354794"
+      }
+    ]
+  }
+]

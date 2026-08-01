@@ -1,0 +1,1928 @@
+{
+  "codeAnalysisSummary": {
+    "totalFiles": 23,
+    "extractedAPIs": 19,
+    "extractedFunctions": 39,
+    "extractedValidations": 5
+  },
+  "testSuites": [
+    {
+      "id": "SUITE_EXHAUSTIVE_APIS_msasufol",
+      "name": "Exhaustive API Endpoint & Security Coverage Suite",
+      "module": "Backend Routes & Controllers",
+      "type": "EXHAUSTIVE_API_MATRIX",
+      "scenarios": [
+        {
+          "id": "TC_API_POS_1",
+          "name": "[HAPPY PATH] POST /register - Valid Payload Execution",
+          "route": "/register",
+          "targetApi": "POST /register",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/register",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "fc045c25ebd2"
+        },
+        {
+          "id": "TC_API_NEG_BODY_1",
+          "name": "[NEGATIVE BODY] POST /register - Missing Required Body Payload Guard",
+          "route": "/register",
+          "targetApi": "POST /register",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/register",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "7eb7cb7e2757"
+        },
+        {
+          "id": "TC_API_POS_2",
+          "name": "[HAPPY PATH] POST /login - Valid Payload Execution",
+          "route": "/login",
+          "targetApi": "POST /login",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/login",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "adb2ea87a020"
+        },
+        {
+          "id": "TC_API_NEG_BODY_2",
+          "name": "[NEGATIVE BODY] POST /login - Missing Required Body Payload Guard",
+          "route": "/login",
+          "targetApi": "POST /login",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/login",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "62c254f9da65"
+        },
+        {
+          "id": "TC_API_POS_3",
+          "name": "[HAPPY PATH] POST /forgot-password - Valid Payload Execution",
+          "route": "/forgot-password",
+          "targetApi": "POST /forgot-password",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/forgot-password",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "b12e00dc316c"
+        },
+        {
+          "id": "TC_API_NEG_BODY_3",
+          "name": "[NEGATIVE BODY] POST /forgot-password - Missing Required Body Payload Guard",
+          "route": "/forgot-password",
+          "targetApi": "POST /forgot-password",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/forgot-password",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "5c9e13f1d438"
+        },
+        {
+          "id": "TC_API_POS_4",
+          "name": "[HAPPY PATH] POST /reset-password/:id/:token - Valid Payload Execution",
+          "route": "/reset-password/:id/:token",
+          "targetApi": "POST /reset-password/:id/:token",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/reset-password/:id/:token",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "a722188192b3"
+        },
+        {
+          "id": "TC_API_NEG_BODY_4",
+          "name": "[NEGATIVE BODY] POST /reset-password/:id/:token - Missing Required Body Payload Guard",
+          "route": "/reset-password/:id/:token",
+          "targetApi": "POST /reset-password/:id/:token",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/reset-password/:id/:token",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "ebf8ddffad6a"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_4",
+          "name": "[SECURITY GUARD] POST /reset-password/:id/:token - Reject Unauthenticated Access",
+          "route": "/reset-password/:id/:token",
+          "targetApi": "POST /reset-password/:id/:token",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/reset-password/:id/:token"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "7ac3ddc39193"
+        },
+        {
+          "id": "TC_API_POS_5",
+          "name": "[HAPPY PATH] GET / - Valid Payload Execution",
+          "route": "/",
+          "targetApi": "GET /",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "a89f4e232b3e"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_5",
+          "name": "[SECURITY GUARD] GET / - Reject Unauthenticated Access",
+          "route": "/",
+          "targetApi": "GET /",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "b4ad8b91b26e"
+        },
+        {
+          "id": "TC_API_POS_6",
+          "name": "[HAPPY PATH] GET /:id - Valid Payload Execution",
+          "route": "/:id",
+          "targetApi": "GET /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/:id",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "751ed06884fd"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_6",
+          "name": "[SECURITY GUARD] GET /:id - Reject Unauthenticated Access",
+          "route": "/:id",
+          "targetApi": "GET /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/:id"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "3ce27b54f406"
+        },
+        {
+          "id": "TC_API_POS_7",
+          "name": "[HAPPY PATH] POST / - Valid Payload Execution",
+          "route": "/",
+          "targetApi": "POST /",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "709d4bc9206e"
+        },
+        {
+          "id": "TC_API_NEG_BODY_7",
+          "name": "[NEGATIVE BODY] POST / - Missing Required Body Payload Guard",
+          "route": "/",
+          "targetApi": "POST /",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "23fd248c60ef"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_7",
+          "name": "[SECURITY GUARD] POST / - Reject Unauthenticated Access",
+          "route": "/",
+          "targetApi": "POST /",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "0d846626221f"
+        },
+        {
+          "id": "TC_API_POS_8",
+          "name": "[HAPPY PATH] PUT /:id - Valid Payload Execution",
+          "route": "/:id",
+          "targetApi": "PUT /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "PUT",
+              "path": "/:id",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "4ad37b1ff431"
+        },
+        {
+          "id": "TC_API_NEG_BODY_8",
+          "name": "[NEGATIVE BODY] PUT /:id - Missing Required Body Payload Guard",
+          "route": "/:id",
+          "targetApi": "PUT /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "PUT",
+              "path": "/:id",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "ff354df7eb98"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_8",
+          "name": "[SECURITY GUARD] PUT /:id - Reject Unauthenticated Access",
+          "route": "/:id",
+          "targetApi": "PUT /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "PUT",
+              "path": "/:id"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "42902128eedb"
+        },
+        {
+          "id": "TC_API_POS_9",
+          "name": "[HAPPY PATH] DELETE /:id - Valid Payload Execution",
+          "route": "/:id",
+          "targetApi": "DELETE /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "DELETE",
+              "path": "/:id",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "1a68b5bb4c5e"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_9",
+          "name": "[SECURITY GUARD] DELETE /:id - Reject Unauthenticated Access",
+          "route": "/:id",
+          "targetApi": "DELETE /:id",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "DELETE",
+              "path": "/:id"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "3eaa664e66c3"
+        },
+        {
+          "id": "TC_API_POS_10",
+          "name": "[HAPPY PATH] DELETE /:courseId/modules/:moduleId - Valid Payload Execution",
+          "route": "/:courseId/modules/:moduleId",
+          "targetApi": "DELETE /:courseId/modules/:moduleId",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "DELETE",
+              "path": "/:courseId/modules/:moduleId",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "9012539e1fc0"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_10",
+          "name": "[SECURITY GUARD] DELETE /:courseId/modules/:moduleId - Reject Unauthenticated Access",
+          "route": "/:courseId/modules/:moduleId",
+          "targetApi": "DELETE /:courseId/modules/:moduleId",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "DELETE",
+              "path": "/:courseId/modules/:moduleId"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "9e785619d47f"
+        },
+        {
+          "id": "TC_API_POS_11",
+          "name": "[HAPPY PATH] POST /create-razorpay-order - Valid Payload Execution",
+          "route": "/create-razorpay-order",
+          "targetApi": "POST /create-razorpay-order",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/create-razorpay-order",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "39a0534fae52"
+        },
+        {
+          "id": "TC_API_NEG_BODY_11",
+          "name": "[NEGATIVE BODY] POST /create-razorpay-order - Missing Required Body Payload Guard",
+          "route": "/create-razorpay-order",
+          "targetApi": "POST /create-razorpay-order",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/create-razorpay-order",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "dc94e820bd19"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_11",
+          "name": "[SECURITY GUARD] POST /create-razorpay-order - Reject Unauthenticated Access",
+          "route": "/create-razorpay-order",
+          "targetApi": "POST /create-razorpay-order",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/create-razorpay-order"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "7ba7ea1e9fdc"
+        },
+        {
+          "id": "TC_API_POS_12",
+          "name": "[HAPPY PATH] POST /verify-enrollment - Valid Payload Execution",
+          "route": "/verify-enrollment",
+          "targetApi": "POST /verify-enrollment",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/verify-enrollment",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "7b1c0f58b0e9"
+        },
+        {
+          "id": "TC_API_NEG_BODY_12",
+          "name": "[NEGATIVE BODY] POST /verify-enrollment - Missing Required Body Payload Guard",
+          "route": "/verify-enrollment",
+          "targetApi": "POST /verify-enrollment",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/verify-enrollment",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "6f729566b3ea"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_12",
+          "name": "[SECURITY GUARD] POST /verify-enrollment - Reject Unauthenticated Access",
+          "route": "/verify-enrollment",
+          "targetApi": "POST /verify-enrollment",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/verify-enrollment"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "7710bb587eaa"
+        },
+        {
+          "id": "TC_API_POS_13",
+          "name": "[HAPPY PATH] GET /check/:courseId - Valid Payload Execution",
+          "route": "/check/:courseId",
+          "targetApi": "GET /check/:courseId",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/check/:courseId",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "5217d1788621"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_13",
+          "name": "[SECURITY GUARD] GET /check/:courseId - Reject Unauthenticated Access",
+          "route": "/check/:courseId",
+          "targetApi": "GET /check/:courseId",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/check/:courseId"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "f928c5af8e78"
+        },
+        {
+          "id": "TC_API_POS_14",
+          "name": "[HAPPY PATH] GET /instructor-sales - Valid Payload Execution",
+          "route": "/instructor-sales",
+          "targetApi": "GET /instructor-sales",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/instructor-sales",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "652b033dce9e"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_14",
+          "name": "[SECURITY GUARD] GET /instructor-sales - Reject Unauthenticated Access",
+          "route": "/instructor-sales",
+          "targetApi": "GET /instructor-sales",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/instructor-sales"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "a5072b570e7b"
+        },
+        {
+          "id": "TC_API_POS_15",
+          "name": "[HAPPY PATH] GET /my-enrollments - Valid Payload Execution",
+          "route": "/my-enrollments",
+          "targetApi": "GET /my-enrollments",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/my-enrollments",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "eabd3f5255ed"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_15",
+          "name": "[SECURITY GUARD] GET /my-enrollments - Reject Unauthenticated Access",
+          "route": "/my-enrollments",
+          "targetApi": "GET /my-enrollments",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/my-enrollments"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "6a4fceb09805"
+        },
+        {
+          "id": "TC_API_POS_16",
+          "name": "[HAPPY PATH] GET /status - Valid Payload Execution",
+          "route": "/status",
+          "targetApi": "GET /status",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/status",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "fde8cecd05e8"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_16",
+          "name": "[SECURITY GUARD] GET /status - Reject Unauthenticated Access",
+          "route": "/status",
+          "targetApi": "GET /status",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/status"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "86b15450500b"
+        },
+        {
+          "id": "TC_API_POS_17",
+          "name": "[HAPPY PATH] POST /setup - Valid Payload Execution",
+          "route": "/setup",
+          "targetApi": "POST /setup",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/setup",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "f8d5ab0c5128"
+        },
+        {
+          "id": "TC_API_NEG_BODY_17",
+          "name": "[NEGATIVE BODY] POST /setup - Missing Required Body Payload Guard",
+          "route": "/setup",
+          "targetApi": "POST /setup",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/setup",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "a4b34ae249dc"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_17",
+          "name": "[SECURITY GUARD] POST /setup - Reject Unauthenticated Access",
+          "route": "/setup",
+          "targetApi": "POST /setup",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/setup"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "4e820106f932"
+        },
+        {
+          "id": "TC_API_POS_18",
+          "name": "[HAPPY PATH] POST /trigger - Valid Payload Execution",
+          "route": "/trigger",
+          "targetApi": "POST /trigger",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/trigger",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 201
+            }
+          ],
+          "hash": "e1abd7dcd591"
+        },
+        {
+          "id": "TC_API_NEG_BODY_18",
+          "name": "[NEGATIVE BODY] POST /trigger - Missing Required Body Payload Guard",
+          "route": "/trigger",
+          "targetApi": "POST /trigger",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "POST",
+              "path": "/trigger",
+              "payload": {}
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "49254981e1ec"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_18",
+          "name": "[SECURITY GUARD] POST /trigger - Reject Unauthenticated Access",
+          "route": "/trigger",
+          "targetApi": "POST /trigger",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "POST",
+              "path": "/trigger"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "959ed10fe71a"
+        },
+        {
+          "id": "TC_API_POS_19",
+          "name": "[HAPPY PATH] GET /earnings - Valid Payload Execution",
+          "route": "/earnings",
+          "targetApi": "GET /earnings",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "steps": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "method": "GET",
+              "path": "/earnings",
+              "payload": "VALID_MOCK_PAYLOAD"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 200
+            }
+          ],
+          "hash": "f69843ef36a5"
+        },
+        {
+          "id": "TC_API_NEG_AUTH_19",
+          "name": "[SECURITY GUARD] GET /earnings - Reject Unauthenticated Access",
+          "route": "/earnings",
+          "targetApi": "GET /earnings",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "steps": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "method": "GET",
+              "path": "/earnings"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 401
+            }
+          ],
+          "hash": "8806dcd9e67d"
+        }
+      ]
+    },
+    {
+      "id": "SUITE_EXHAUSTIVE_FUNCTIONS_msasufol",
+      "name": "Exhaustive Function Unit & Parameter Logic Suite",
+      "module": "Source Functions & Logic",
+      "type": "EXHAUSTIVE_FUNCTION_UNIT_MATRIX",
+      "scenarios": [
+        {
+          "id": "TC_FUNC_UNIT_1",
+          "name": "[UNIT LOGIC] AnnouncementBar() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "AnnouncementBar",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "AnnouncementBar",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "90b6024c857a"
+        },
+        {
+          "id": "TC_FUNC_UNIT_2",
+          "name": "[UNIT LOGIC] Navbar() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "Navbar",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Navbar",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "4af8c05d4f86"
+        },
+        {
+          "id": "TC_FUNC_UNIT_3",
+          "name": "[UNIT LOGIC] handleLogout() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "handleLogout",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleLogout",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "f14fb458268c"
+        },
+        {
+          "id": "TC_FUNC_UNIT_4",
+          "name": "[UNIT LOGIC] BackButton() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "BackButton",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "BackButton",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "39625ef73938"
+        },
+        {
+          "id": "TC_FUNC_UNIT_5",
+          "name": "[UNIT LOGIC] PageSideFeatures() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "PageSideFeatures",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "PageSideFeatures",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "1f7aff92160b"
+        },
+        {
+          "id": "TC_FUNC_UNIT_6",
+          "name": "[UNIT LOGIC] App() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "functionName": "App",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "App",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "497690a0bedc"
+        },
+        {
+          "id": "TC_FUNC_UNIT_7",
+          "name": "[UNIT LOGIC] CourseDetail() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "functionName": "CourseDetail",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "CourseDetail",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "dbfc89d7ce11"
+        },
+        {
+          "id": "TC_FUNC_UNIT_8",
+          "name": "[UNIT LOGIC] fetchCourseAndAccess() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "functionName": "fetchCourseAndAccess",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "fetchCourseAndAccess",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "e893fa1fc079"
+        },
+        {
+          "id": "TC_FUNC_UNIT_9",
+          "name": "[UNIT LOGIC] loadRazorpayScript() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "functionName": "loadRazorpayScript",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "loadRazorpayScript",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "3349147eeaa7"
+        },
+        {
+          "id": "TC_FUNC_UNIT_10",
+          "name": "[UNIT LOGIC] handleEnroll() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "functionName": "handleEnroll",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleEnroll",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "bddfb6b4c69d"
+        },
+        {
+          "id": "TC_FUNC_UNIT_11",
+          "name": "[UNIT LOGIC] authHeader() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "authHeader",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "authHeader",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "976686ab0bf5"
+        },
+        {
+          "id": "TC_FUNC_UNIT_12",
+          "name": "[UNIT LOGIC] getInitials(name = '') - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "getInitials",
+          "params": "name = ''",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "getInitials",
+              "params": "name = ''"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "b726bf819cd4"
+        },
+        {
+          "id": "TC_FUNC_UNIT_13",
+          "name": "[UNIT LOGIC] ProgressBar({ pct, color = 'green' }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "ProgressBar",
+          "params": "{ pct, color = 'green' }",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "ProgressBar",
+              "params": "{ pct, color = 'green' }"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "8a2e70e0910b"
+        },
+        {
+          "id": "TC_FUNC_UNIT_14",
+          "name": "[UNIT LOGIC] InstructorDashboard({ user }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "InstructorDashboard",
+          "params": "{ user }",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "InstructorDashboard",
+              "params": "{ user }"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "dab6e52a7ddb"
+        },
+        {
+          "id": "TC_FUNC_UNIT_15",
+          "name": "[UNIT LOGIC] fetchAll() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "fetchAll",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "fetchAll",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ba5e8d7dc03b"
+        },
+        {
+          "id": "TC_FUNC_UNIT_16",
+          "name": "[UNIT LOGIC] fetchPayoutStatus() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "fetchPayoutStatus",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "fetchPayoutStatus",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "44e4e88299c4"
+        },
+        {
+          "id": "TC_FUNC_UNIT_17",
+          "name": "[UNIT LOGIC] handleBankSetup(e) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleBankSetup",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleBankSetup",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ff8fd1894f3c"
+        },
+        {
+          "id": "TC_FUNC_UNIT_18",
+          "name": "[UNIT LOGIC] handleTriggerPayout() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleTriggerPayout",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleTriggerPayout",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "02fac04bc6ae"
+        },
+        {
+          "id": "TC_FUNC_UNIT_19",
+          "name": "[UNIT LOGIC] handleAddModule() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleAddModule",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleAddModule",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "98ae4fb1805f"
+        },
+        {
+          "id": "TC_FUNC_UNIT_20",
+          "name": "[UNIT LOGIC] handleCreateCourse(e) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleCreateCourse",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleCreateCourse",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "b60f53e25d28"
+        },
+        {
+          "id": "TC_FUNC_UNIT_21",
+          "name": "[UNIT LOGIC] handleDelete(id) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleDelete",
+          "params": "id",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleDelete",
+              "params": "id"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "7510655aa123"
+        },
+        {
+          "id": "TC_FUNC_UNIT_22",
+          "name": "[UNIT LOGIC] handleDeleteModule(courseId, moduleId) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleDeleteModule",
+          "params": "courseId, moduleId",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleDeleteModule",
+              "params": "courseId, moduleId"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "fbaa20359ed6"
+        },
+        {
+          "id": "TC_FUNC_UNIT_23",
+          "name": "[UNIT LOGIC] handleUpdateCourse(id) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "handleUpdateCourse",
+          "params": "id",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleUpdateCourse",
+              "params": "id"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "b6e7aa45db14"
+        },
+        {
+          "id": "TC_FUNC_UNIT_24",
+          "name": "[UNIT LOGIC] LearnerDashboard({ user }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "LearnerDashboard",
+          "params": "{ user }",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "LearnerDashboard",
+              "params": "{ user }"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "c8c76755b091"
+        },
+        {
+          "id": "TC_FUNC_UNIT_25",
+          "name": "[UNIT LOGIC] fetchData() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "fetchData",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "fetchData",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "b98a18801862"
+        },
+        {
+          "id": "TC_FUNC_UNIT_26",
+          "name": "[UNIT LOGIC] Dashboard() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "functionName": "Dashboard",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Dashboard",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ebff80d964e3"
+        },
+        {
+          "id": "TC_FUNC_UNIT_27",
+          "name": "[UNIT LOGIC] ForgotPassword() - Parameter Boundary Test [Source: client/src/pages/ForgotPassword.jsx]",
+          "sourceFile": "client/src/pages/ForgotPassword.jsx",
+          "functionName": "ForgotPassword",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "ForgotPassword",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "11e5e4f6198b"
+        },
+        {
+          "id": "TC_FUNC_UNIT_28",
+          "name": "[UNIT LOGIC] handleForgot(e) - Parameter Boundary Test [Source: client/src/pages/ForgotPassword.jsx]",
+          "sourceFile": "client/src/pages/ForgotPassword.jsx",
+          "functionName": "handleForgot",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleForgot",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "de2a948f6dee"
+        },
+        {
+          "id": "TC_FUNC_UNIT_29",
+          "name": "[UNIT LOGIC] Home() - Parameter Boundary Test [Source: client/src/pages/Home.jsx]",
+          "sourceFile": "client/src/pages/Home.jsx",
+          "functionName": "Home",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Home",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "bf412d23d166"
+        },
+        {
+          "id": "TC_FUNC_UNIT_30",
+          "name": "[UNIT LOGIC] Login() - Parameter Boundary Test [Source: client/src/pages/Login.jsx]",
+          "sourceFile": "client/src/pages/Login.jsx",
+          "functionName": "Login",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Login",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ae1a7ce58aa1"
+        },
+        {
+          "id": "TC_FUNC_UNIT_31",
+          "name": "[UNIT LOGIC] handleLogin(e) - Parameter Boundary Test [Source: client/src/pages/Login.jsx]",
+          "sourceFile": "client/src/pages/Login.jsx",
+          "functionName": "handleLogin",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleLogin",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ccc9a87bd309"
+        },
+        {
+          "id": "TC_FUNC_UNIT_32",
+          "name": "[UNIT LOGIC] Register() - Parameter Boundary Test [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "functionName": "Register",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Register",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "39502ff6dbe6"
+        },
+        {
+          "id": "TC_FUNC_UNIT_33",
+          "name": "[UNIT LOGIC] handleRegister(e) - Parameter Boundary Test [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "functionName": "handleRegister",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleRegister",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "b3b1cb203376"
+        },
+        {
+          "id": "TC_FUNC_UNIT_34",
+          "name": "[UNIT LOGIC] ResetPassword() - Parameter Boundary Test [Source: client/src/pages/ResetPassword.jsx]",
+          "sourceFile": "client/src/pages/ResetPassword.jsx",
+          "functionName": "ResetPassword",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "ResetPassword",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "01a2d9bfbf11"
+        },
+        {
+          "id": "TC_FUNC_UNIT_35",
+          "name": "[UNIT LOGIC] handleReset(e) - Parameter Boundary Test [Source: client/src/pages/ResetPassword.jsx]",
+          "sourceFile": "client/src/pages/ResetPassword.jsx",
+          "functionName": "handleReset",
+          "params": "e",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "handleReset",
+              "params": "e"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "db2593c2be2c"
+        },
+        {
+          "id": "TC_FUNC_UNIT_36",
+          "name": "[UNIT LOGIC] Success() - Parameter Boundary Test [Source: client/src/pages/Success.jsx]",
+          "sourceFile": "client/src/pages/Success.jsx",
+          "functionName": "Success",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "Success",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "7858e769b81c"
+        },
+        {
+          "id": "TC_FUNC_UNIT_37",
+          "name": "[UNIT LOGIC] confirmPayment() - Parameter Boundary Test [Source: client/src/pages/Success.jsx]",
+          "sourceFile": "client/src/pages/Success.jsx",
+          "functionName": "confirmPayment",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "confirmPayment",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "ad935800bbe7"
+        },
+        {
+          "id": "TC_FUNC_UNIT_38",
+          "name": "[UNIT LOGIC] rzpAuth() - Parameter Boundary Test [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "functionName": "rzpAuth",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "rzpAuth",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "53424505e6fe"
+        },
+        {
+          "id": "TC_FUNC_UNIT_39",
+          "name": "[UNIT LOGIC] seedDB() - Parameter Boundary Test [Source: server/seed.js]",
+          "sourceFile": "server/seed.js",
+          "functionName": "seedDB",
+          "params": "",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "steps": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "functionName": "seedDB",
+              "params": ""
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN"
+            }
+          ],
+          "hash": "09f537cbb6a7"
+        }
+      ]
+    },
+    {
+      "id": "SUITE_EXHAUSTIVE_VALIDATIONS_msasufol",
+      "name": "Exhaustive Code Boundary & Input Constraint Guard Suite",
+      "module": "Validation Rules",
+      "type": "EXHAUSTIVE_VALIDATION_MATRIX",
+      "scenarios": [
+        {
+          "id": "TC_VAL_GUARD_1",
+          "name": "[BOUNDARY GUARD] req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/courses.js]",
+          "sourceFile": "server/routes/courses.js",
+          "conditionTested": "req.user.role !== 'instructor' && req.user.role !== 'admin'",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "steps": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "condition": "req.user.role !== 'instructor' && req.user.role !== 'admin'"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 403
+            }
+          ],
+          "hash": "a36679753934"
+        },
+        {
+          "id": "TC_VAL_GUARD_2",
+          "name": "[BOUNDARY GUARD] !process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET [Source: server/routes/payments.js]",
+          "sourceFile": "server/routes/payments.js",
+          "conditionTested": "!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "steps": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "condition": "!process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "13905853f33c"
+        },
+        {
+          "id": "TC_VAL_GUARD_3",
+          "name": "[BOUNDARY GUARD] !accountHolderName || !accountNumber || !ifscCode || !bankName [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "conditionTested": "!accountHolderName || !accountNumber || !ifscCode || !bankName",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "steps": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "condition": "!accountHolderName || !accountNumber || !ifscCode || !bankName"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "84302c765ab9"
+        },
+        {
+          "id": "TC_VAL_GUARD_4",
+          "name": "[BOUNDARY GUARD] req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "conditionTested": "req.user.role !== 'instructor' && req.user.role !== 'admin'",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "steps": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "condition": "req.user.role !== 'instructor' && req.user.role !== 'admin'"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 403
+            }
+          ],
+          "hash": "0b686d5faba3"
+        },
+        {
+          "id": "TC_VAL_GUARD_5",
+          "name": "[BOUNDARY GUARD] !instructor.payoutSetupComplete || !instructor.bankDetails?.accountNumber [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "conditionTested": "!instructor.payoutSetupComplete || !instructor.bankDetails?.accountNumber",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "steps": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "condition": "!instructor.payoutSetupComplete || !instructor.bankDetails?.accountNumber"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "expectedStatus": 400
+            }
+          ],
+          "hash": "93bee04c82b5"
+        }
+      ]
+    },
+    {
+      "id": "SUITE_EXHAUSTIVE_UI_msasufol",
+      "name": "Exhaustive UI Component & Form Input Edge Case Suite",
+      "module": "Frontend Forms & Components",
+      "type": "EXHAUSTIVE_UI_FIELD_MATRIX",
+      "scenarios": [
+        {
+          "id": "TC_UI_FIELD_1",
+          "name": "[UI FIELD] Input Field 'sortBy' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "fieldName": "sortBy",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"sortBy\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "05c498a73dc0"
+        },
+        {
+          "id": "TC_UI_FIELD_2",
+          "name": "[UI FIELD] Input Field 'priceFilter' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "fieldName": "priceFilter",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"priceFilter\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "9d143bfe51e9"
+        },
+        {
+          "id": "TC_UI_FIELD_3",
+          "name": "[UI FIELD] Input Field 'enrollFilter' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "fieldName": "enrollFilter",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"enrollFilter\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "867ba593f3b2"
+        },
+        {
+          "id": "TC_UI_FIELD_4",
+          "name": "[UI FIELD] Input Field 'name' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "fieldName": "name",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"name\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "a8345f641eb3"
+        },
+        {
+          "id": "TC_UI_FIELD_5",
+          "name": "[UI FIELD] Input Field 'email' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "fieldName": "email",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"email\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "500cb0034b59"
+        },
+        {
+          "id": "TC_UI_FIELD_6",
+          "name": "[UI FIELD] Input Field 'password' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "fieldName": "password",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"password\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "27ae0333c0a3"
+        },
+        {
+          "id": "TC_UI_FIELD_7",
+          "name": "[UI FIELD] Input Field 'role' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "fieldName": "role",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "steps": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "selector": "input[name=\"role\"]",
+              "payload": "<script>alert('XSS')</script>"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED"
+            }
+          ],
+          "hash": "ca38c8715120"
+        }
+      ]
+    }
+  ]
+}

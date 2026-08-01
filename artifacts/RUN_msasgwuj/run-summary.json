@@ -1,0 +1,1030 @@
+{
+  "runId": "RUN_msasgwuj",
+  "startTime": "2026-08-01T19:53:15.596Z",
+  "endTime": "2026-08-01T19:53:15.598Z",
+  "totalPassed": 50,
+  "totalFailed": 0,
+  "totalHealedLocators": 0,
+  "suiteResults": [
+    {
+      "suiteId": "SUITE_CODE_APIS_msasgwub",
+      "suiteName": "Extracted API Controller & Route Integration Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_CODE_API_1",
+          "name": "Extracted Route Test: POST /punch-in [Source: backend/routes/attendance.routes.js]",
+          "status": "PASSED",
+          "durationMs": 93,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_2",
+          "name": "Extracted Route Test: GET /today-status [Source: backend/routes/attendance.routes.js]",
+          "status": "PASSED",
+          "durationMs": 142,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_3",
+          "name": "Extracted Route Test: GET /my-attendance [Source: backend/routes/attendance.routes.js]",
+          "status": "PASSED",
+          "durationMs": 161,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_4",
+          "name": "Extracted Route Test: GET /admin-all [Source: backend/routes/attendance.routes.js]",
+          "status": "PASSED",
+          "durationMs": 228,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_5",
+          "name": "Extracted Route Test: POST /register [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 113,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_6",
+          "name": "Extracted Route Test: GET /verify-email [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 228,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_7",
+          "name": "Extracted Route Test: POST /verify-email-dev [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 131,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_8",
+          "name": "Extracted Route Test: GET /branches [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 176,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_9",
+          "name": "Extracted Route Test: POST /login [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 83,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_10",
+          "name": "Extracted Route Test: POST /forgot-password [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 160,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_11",
+          "name": "Extracted Route Test: POST /reset-password [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 104,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_12",
+          "name": "Extracted Route Test: POST /refresh [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 84,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_13",
+          "name": "Extracted Route Test: POST /logout [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 218,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_14",
+          "name": "Extracted Route Test: POST /logout-all [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 211,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_15",
+          "name": "Extracted Route Test: GET /me [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 119,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_16",
+          "name": "Extracted Route Test: GET /sessions [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 209,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_17",
+          "name": "Extracted Route Test: DELETE /sessions/:id [Source: backend/routes/auth.routes.js]",
+          "status": "PASSED",
+          "durationMs": 174,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_18",
+          "name": "Extracted Route Test: GET / [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 217,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_19",
+          "name": "Extracted Route Test: GET /:id [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 159,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_20",
+          "name": "Extracted Route Test: POST / [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 201,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_21",
+          "name": "Extracted Route Test: PUT /:id [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 172,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_22",
+          "name": "Extracted Route Test: PATCH /:id/status [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 89,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_23",
+          "name": "Extracted Route Test: PATCH /:id/reset-password [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 222,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_24",
+          "name": "Extracted Route Test: DELETE /:id [Source: backend/routes/employee.routes.js]",
+          "status": "PASSED",
+          "durationMs": 170,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_25",
+          "name": "Extracted Route Test: GET /health [Source: backend/routes/health.routes.js]",
+          "status": "PASSED",
+          "durationMs": 206,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_26",
+          "name": "Extracted Route Test: GET /health [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 123,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_27",
+          "name": "Extracted Route Test: GET /admin/pending-registrations [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 168,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_28",
+          "name": "Extracted Route Test: POST /admin/pending-registrations/:id/approve [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 178,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_29",
+          "name": "Extracted Route Test: POST /admin/pending-registrations/:id/reject [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 217,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_30",
+          "name": "Extracted Route Test: GET /admin/security [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 80,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_31",
+          "name": "Extracted Route Test: GET /admin/office [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 210,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_32",
+          "name": "Extracted Route Test: PUT /admin/office [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 129,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_33",
+          "name": "Extracted Route Test: GET /admin/company [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 130,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_34",
+          "name": "Extracted Route Test: PUT /admin/company [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 168,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_35",
+          "name": "Extracted Route Test: GET /admin/audit-logs [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 192,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_36",
+          "name": "Extracted Route Test: GET /profile [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 221,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_37",
+          "name": "Extracted Route Test: PUT /profile [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 205,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_38",
+          "name": "Extracted Route Test: PATCH /profile/change-password [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 109,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_39",
+          "name": "Extracted Route Test: GET /admin/attendance/summary [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 87,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_40",
+          "name": "Extracted Route Test: GET /admin/attendance/analytics [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 109,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_41",
+          "name": "Extracted Route Test: GET /admin/attendance/export/excel [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 96,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_42",
+          "name": "Extracted Route Test: GET /admin/attendance/export/csv [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 227,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_43",
+          "name": "Extracted Route Test: GET /admin/attendance/export/pdf [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 92,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_44",
+          "name": "Extracted Route Test: GET /admin/attendance [Source: backend/routes/index.js]",
+          "status": "PASSED",
+          "durationMs": 111,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_45",
+          "name": "Extracted Route Test: GET /api/version [Source: backend/server.js]",
+          "status": "PASSED",
+          "durationMs": 103,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_CODE_VALIDATION_msasgwuc",
+      "suiteName": "Extracted Code Validation & Boundary Edge Cases",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_CODE_VAL_1",
+          "name": "Boundary Guard: distanceInMeters > GEOFENCE_RADIUS_METERS [Source: ai-testing-platform/engine/ai-failure-analyst.js]",
+          "status": "PASSED",
+          "durationMs": 206,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_2",
+          "name": "Boundary Guard: !user || user.isDeleted [Source: backend/controllers/adminRegistration.controller.js]",
+          "status": "PASSED",
+          "durationMs": 200,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_3",
+          "name": "Boundary Guard: user.accountStatus === 'APPROVED' [Source: backend/controllers/adminRegistration.controller.js]",
+          "status": "PASSED",
+          "durationMs": 218,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_4",
+          "name": "Boundary Guard: existingEmpId [Source: backend/controllers/adminRegistration.controller.js]",
+          "status": "PASSED",
+          "durationMs": 185,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_5",
+          "name": "Boundary Guard: !user || user.isDeleted [Source: backend/controllers/adminRegistration.controller.js]",
+          "status": "PASSED",
+          "durationMs": 157,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    }
+  ],
+  "telemetry": {
+    "screenshots": [],
+    "videos": [],
+    "harNetworkLogs": [],
+    "consoleLogs": []
+  }
+}

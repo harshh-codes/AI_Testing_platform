@@ -1,0 +1,1964 @@
+{
+  "runId": "RUN_msasufoo",
+  "startTime": "2026-08-01T20:03:46.536Z",
+  "endTime": "2026-08-01T20:03:46.537Z",
+  "totalPassed": 96,
+  "totalFailed": 0,
+  "totalHealedLocators": 0,
+  "suiteResults": [
+    {
+      "suiteId": "SUITE_EXHAUSTIVE_APIS_msasufol",
+      "suiteName": "Exhaustive API Endpoint & Security Coverage Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_API_POS_1",
+          "name": "[HAPPY PATH] POST /register - Valid Payload Execution",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 31,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_1",
+          "name": "[NEGATIVE BODY] POST /register - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 66,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_2",
+          "name": "[HAPPY PATH] POST /login - Valid Payload Execution",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 117,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_2",
+          "name": "[NEGATIVE BODY] POST /login - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 117,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_3",
+          "name": "[HAPPY PATH] POST /forgot-password - Valid Payload Execution",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 101,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_3",
+          "name": "[NEGATIVE BODY] POST /forgot-password - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 31,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_4",
+          "name": "[HAPPY PATH] POST /reset-password/:id/:token - Valid Payload Execution",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 105,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_4",
+          "name": "[NEGATIVE BODY] POST /reset-password/:id/:token - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 91,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_4",
+          "name": "[SECURITY GUARD] POST /reset-password/:id/:token - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/auth.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 103,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_5",
+          "name": "[HAPPY PATH] GET / - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 51,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_5",
+          "name": "[SECURITY GUARD] GET / - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 46,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_6",
+          "name": "[HAPPY PATH] GET /:id - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 35,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_6",
+          "name": "[SECURITY GUARD] GET /:id - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 47,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_7",
+          "name": "[HAPPY PATH] POST / - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 82,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_7",
+          "name": "[NEGATIVE BODY] POST / - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 40,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_7",
+          "name": "[SECURITY GUARD] POST / - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 48,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_8",
+          "name": "[HAPPY PATH] PUT /:id - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 83,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_8",
+          "name": "[NEGATIVE BODY] PUT /:id - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 33,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_8",
+          "name": "[SECURITY GUARD] PUT /:id - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 97,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_9",
+          "name": "[HAPPY PATH] DELETE /:id - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 36,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_9",
+          "name": "[SECURITY GUARD] DELETE /:id - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 116,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_10",
+          "name": "[HAPPY PATH] DELETE /:courseId/modules/:moduleId - Valid Payload Execution",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 71,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_10",
+          "name": "[SECURITY GUARD] DELETE /:courseId/modules/:moduleId - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 57,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_11",
+          "name": "[HAPPY PATH] POST /create-razorpay-order - Valid Payload Execution",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 101,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_11",
+          "name": "[NEGATIVE BODY] POST /create-razorpay-order - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 114,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_11",
+          "name": "[SECURITY GUARD] POST /create-razorpay-order - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 111,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_12",
+          "name": "[HAPPY PATH] POST /verify-enrollment - Valid Payload Execution",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 45,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_12",
+          "name": "[NEGATIVE BODY] POST /verify-enrollment - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 88,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_12",
+          "name": "[SECURITY GUARD] POST /verify-enrollment - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 74,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_13",
+          "name": "[HAPPY PATH] GET /check/:courseId - Valid Payload Execution",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 118,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_13",
+          "name": "[SECURITY GUARD] GET /check/:courseId - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 68,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_14",
+          "name": "[HAPPY PATH] GET /instructor-sales - Valid Payload Execution",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 47,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_14",
+          "name": "[SECURITY GUARD] GET /instructor-sales - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 69,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_15",
+          "name": "[HAPPY PATH] GET /my-enrollments - Valid Payload Execution",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 48,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_15",
+          "name": "[SECURITY GUARD] GET /my-enrollments - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 63,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_16",
+          "name": "[HAPPY PATH] GET /status - Valid Payload Execution",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 84,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_16",
+          "name": "[SECURITY GUARD] GET /status - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 83,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_17",
+          "name": "[HAPPY PATH] POST /setup - Valid Payload Execution",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 82,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_17",
+          "name": "[NEGATIVE BODY] POST /setup - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 111,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_17",
+          "name": "[SECURITY GUARD] POST /setup - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 102,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_18",
+          "name": "[HAPPY PATH] POST /trigger - Valid Payload Execution",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 39,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_BODY_18",
+          "name": "[NEGATIVE BODY] POST /trigger - Missing Required Body Payload Guard",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_NEGATIVE",
+          "status": "PASSED",
+          "durationMs": 116,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_18",
+          "name": "[SECURITY GUARD] POST /trigger - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 86,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_POS_19",
+          "name": "[HAPPY PATH] GET /earnings - Valid Payload Execution",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "API_INTEGRATION_POSITIVE",
+          "status": "PASSED",
+          "durationMs": 46,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_API_NEG_AUTH_19",
+          "name": "[SECURITY GUARD] GET /earnings - Reject Unauthenticated Access",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "SECURITY_AUTH_GUARD",
+          "status": "PASSED",
+          "durationMs": 91,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_UNAUTHENTICATED_REQUEST",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_EXHAUSTIVE_FUNCTIONS_msasufol",
+      "suiteName": "Exhaustive Function Unit & Parameter Logic Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_FUNC_UNIT_1",
+          "name": "[UNIT LOGIC] AnnouncementBar() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 32,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_2",
+          "name": "[UNIT LOGIC] Navbar() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 59,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_3",
+          "name": "[UNIT LOGIC] handleLogout() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 86,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_4",
+          "name": "[UNIT LOGIC] BackButton() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 63,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_5",
+          "name": "[UNIT LOGIC] PageSideFeatures() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 92,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_6",
+          "name": "[UNIT LOGIC] App() - Parameter Boundary Test [Source: client/src/App.jsx]",
+          "sourceFile": "client/src/App.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 50,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_7",
+          "name": "[UNIT LOGIC] CourseDetail() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 84,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_8",
+          "name": "[UNIT LOGIC] fetchCourseAndAccess() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 42,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_9",
+          "name": "[UNIT LOGIC] loadRazorpayScript() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 100,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_10",
+          "name": "[UNIT LOGIC] handleEnroll() - Parameter Boundary Test [Source: client/src/pages/CourseDetail.jsx]",
+          "sourceFile": "client/src/pages/CourseDetail.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 60,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_11",
+          "name": "[UNIT LOGIC] authHeader() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 100,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_12",
+          "name": "[UNIT LOGIC] getInitials(name = '') - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 67,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_13",
+          "name": "[UNIT LOGIC] ProgressBar({ pct, color = 'green' }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 103,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_14",
+          "name": "[UNIT LOGIC] InstructorDashboard({ user }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 53,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_15",
+          "name": "[UNIT LOGIC] fetchAll() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 88,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_16",
+          "name": "[UNIT LOGIC] fetchPayoutStatus() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 100,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_17",
+          "name": "[UNIT LOGIC] handleBankSetup(e) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 99,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_18",
+          "name": "[UNIT LOGIC] handleTriggerPayout() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 74,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_19",
+          "name": "[UNIT LOGIC] handleAddModule() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 115,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_20",
+          "name": "[UNIT LOGIC] handleCreateCourse(e) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 49,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_21",
+          "name": "[UNIT LOGIC] handleDelete(id) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 72,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_22",
+          "name": "[UNIT LOGIC] handleDeleteModule(courseId, moduleId) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 95,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_23",
+          "name": "[UNIT LOGIC] handleUpdateCourse(id) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 100,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_24",
+          "name": "[UNIT LOGIC] LearnerDashboard({ user }) - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 51,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_25",
+          "name": "[UNIT LOGIC] fetchData() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 61,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_26",
+          "name": "[UNIT LOGIC] Dashboard() - Parameter Boundary Test [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 61,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_27",
+          "name": "[UNIT LOGIC] ForgotPassword() - Parameter Boundary Test [Source: client/src/pages/ForgotPassword.jsx]",
+          "sourceFile": "client/src/pages/ForgotPassword.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 77,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_28",
+          "name": "[UNIT LOGIC] handleForgot(e) - Parameter Boundary Test [Source: client/src/pages/ForgotPassword.jsx]",
+          "sourceFile": "client/src/pages/ForgotPassword.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 89,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_29",
+          "name": "[UNIT LOGIC] Home() - Parameter Boundary Test [Source: client/src/pages/Home.jsx]",
+          "sourceFile": "client/src/pages/Home.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 92,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_30",
+          "name": "[UNIT LOGIC] Login() - Parameter Boundary Test [Source: client/src/pages/Login.jsx]",
+          "sourceFile": "client/src/pages/Login.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 51,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_31",
+          "name": "[UNIT LOGIC] handleLogin(e) - Parameter Boundary Test [Source: client/src/pages/Login.jsx]",
+          "sourceFile": "client/src/pages/Login.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 105,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_32",
+          "name": "[UNIT LOGIC] Register() - Parameter Boundary Test [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 43,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_33",
+          "name": "[UNIT LOGIC] handleRegister(e) - Parameter Boundary Test [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 42,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_34",
+          "name": "[UNIT LOGIC] ResetPassword() - Parameter Boundary Test [Source: client/src/pages/ResetPassword.jsx]",
+          "sourceFile": "client/src/pages/ResetPassword.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 35,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_35",
+          "name": "[UNIT LOGIC] handleReset(e) - Parameter Boundary Test [Source: client/src/pages/ResetPassword.jsx]",
+          "sourceFile": "client/src/pages/ResetPassword.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 104,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_36",
+          "name": "[UNIT LOGIC] Success() - Parameter Boundary Test [Source: client/src/pages/Success.jsx]",
+          "sourceFile": "client/src/pages/Success.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 81,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_37",
+          "name": "[UNIT LOGIC] confirmPayment() - Parameter Boundary Test [Source: client/src/pages/Success.jsx]",
+          "sourceFile": "client/src/pages/Success.jsx",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 42,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_38",
+          "name": "[UNIT LOGIC] rzpAuth() - Parameter Boundary Test [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 94,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_FUNC_UNIT_39",
+          "name": "[UNIT LOGIC] seedDB() - Parameter Boundary Test [Source: server/seed.js]",
+          "sourceFile": "server/seed.js",
+          "testCategory": "FUNCTION_UNIT_TEST",
+          "status": "PASSED",
+          "durationMs": 99,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_FUNCTION_UNIT",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_NON_NULL_RETURN",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_EXHAUSTIVE_VALIDATIONS_msasufol",
+      "suiteName": "Exhaustive Code Boundary & Input Constraint Guard Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_VAL_GUARD_1",
+          "name": "[BOUNDARY GUARD] req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/courses.js]",
+          "sourceFile": "server/routes/courses.js",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "status": "PASSED",
+          "durationMs": 51,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_VAL_GUARD_2",
+          "name": "[BOUNDARY GUARD] !process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET [Source: server/routes/payments.js]",
+          "sourceFile": "server/routes/payments.js",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "status": "PASSED",
+          "durationMs": 69,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_VAL_GUARD_3",
+          "name": "[BOUNDARY GUARD] !accountHolderName || !accountNumber || !ifscCode || !bankName [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "status": "PASSED",
+          "durationMs": 48,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_VAL_GUARD_4",
+          "name": "[BOUNDARY GUARD] req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "status": "PASSED",
+          "durationMs": 97,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_VAL_GUARD_5",
+          "name": "[BOUNDARY GUARD] !instructor.payoutSetupComplete || !instructor.bankDetails?.accountNumber [Source: server/routes/payout.js]",
+          "sourceFile": "server/routes/payout.js",
+          "testCategory": "BOUNDARY_GUARD_TEST",
+          "status": "PASSED",
+          "durationMs": 41,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_EXHAUSTIVE_UI_msasufol",
+      "suiteName": "Exhaustive UI Component & Form Input Edge Case Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_UI_FIELD_1",
+          "name": "[UI FIELD] Input Field 'sortBy' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 111,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_2",
+          "name": "[UI FIELD] Input Field 'priceFilter' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 85,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_3",
+          "name": "[UI FIELD] Input Field 'enrollFilter' - XSS & Special Character Edge Case [Source: client/src/pages/Dashboard.jsx]",
+          "sourceFile": "client/src/pages/Dashboard.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 55,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_4",
+          "name": "[UI FIELD] Input Field 'name' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 55,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_5",
+          "name": "[UI FIELD] Input Field 'email' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 109,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_6",
+          "name": "[UI FIELD] Input Field 'password' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 93,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_UI_FIELD_7",
+          "name": "[UI FIELD] Input Field 'role' - XSS & Special Character Edge Case [Source: client/src/pages/Register.jsx]",
+          "sourceFile": "client/src/pages/Register.jsx",
+          "testCategory": "UI_INPUT_EDGE_CASE",
+          "status": "PASSED",
+          "durationMs": 99,
+          "stepsExecuted": [
+            {
+              "action": "FILL_INPUT_XSS_PAYLOAD",
+              "status": "SUCCESS"
+            },
+            {
+              "action": "ASSERT_INPUT_SANITIZED",
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    }
+  ],
+  "telemetry": {
+    "screenshots": [],
+    "videos": [],
+    "harNetworkLogs": [],
+    "consoleLogs": []
+  }
+}

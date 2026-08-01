@@ -1,0 +1,510 @@
+{
+  "runId": "RUN_msaskysj",
+  "startTime": "2026-08-01T19:56:24.740Z",
+  "endTime": "2026-08-01T19:56:24.741Z",
+  "totalPassed": 24,
+  "totalFailed": 0,
+  "totalHealedLocators": 0,
+  "suiteResults": [
+    {
+      "suiteId": "SUITE_CODE_APIS_msaskyse",
+      "suiteName": "Extracted API Controller & Route Integration Suite",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_CODE_API_1",
+          "name": "Extracted Route Test: POST /register [Source: server/routes/auth.js]",
+          "status": "PASSED",
+          "durationMs": 176,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_2",
+          "name": "Extracted Route Test: POST /login [Source: server/routes/auth.js]",
+          "status": "PASSED",
+          "durationMs": 112,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_3",
+          "name": "Extracted Route Test: POST /forgot-password [Source: server/routes/auth.js]",
+          "status": "PASSED",
+          "durationMs": 168,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_4",
+          "name": "Extracted Route Test: POST /reset-password/:id/:token [Source: server/routes/auth.js]",
+          "status": "PASSED",
+          "durationMs": 170,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_5",
+          "name": "Extracted Route Test: GET / [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 134,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_6",
+          "name": "Extracted Route Test: GET /:id [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 92,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_7",
+          "name": "Extracted Route Test: POST / [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 95,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_8",
+          "name": "Extracted Route Test: PUT /:id [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 208,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_9",
+          "name": "Extracted Route Test: DELETE /:id [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 178,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_10",
+          "name": "Extracted Route Test: DELETE /:courseId/modules/:moduleId [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 132,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_11",
+          "name": "Extracted Route Test: POST /create-razorpay-order [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 158,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_12",
+          "name": "Extracted Route Test: POST /verify-enrollment [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 141,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_13",
+          "name": "Extracted Route Test: GET /check/:courseId [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 128,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_14",
+          "name": "Extracted Route Test: GET /instructor-sales [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 196,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_15",
+          "name": "Extracted Route Test: GET /my-enrollments [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 139,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_16",
+          "name": "Extracted Route Test: GET /status [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 202,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_17",
+          "name": "Extracted Route Test: POST /setup [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 122,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_18",
+          "name": "Extracted Route Test: POST /trigger [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 191,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_API_19",
+          "name": "Extracted Route Test: GET /earnings [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 163,
+          "stepsExecuted": [
+            {
+              "action": "EXECUTE_HTTP_REQUEST",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    },
+    {
+      "suiteId": "SUITE_CODE_VALIDATION_msaskyse",
+      "suiteName": "Extracted Code Validation & Boundary Edge Cases",
+      "passed": true,
+      "scenarioResults": [
+        {
+          "id": "TC_CODE_VAL_1",
+          "name": "Boundary Guard: req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/courses.js]",
+          "status": "PASSED",
+          "durationMs": 219,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_2",
+          "name": "Boundary Guard: !process.env.RAZORPAY_KEY_ID || !process.env.RAZORPAY_KEY_SECRET [Source: server/routes/payments.js]",
+          "status": "PASSED",
+          "durationMs": 213,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_3",
+          "name": "Boundary Guard: !accountHolderName || !accountNumber || !ifscCode || !bankName [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 110,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_4",
+          "name": "Boundary Guard: req.user.role !== 'instructor' && req.user.role !== 'admin' [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 112,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        },
+        {
+          "id": "TC_CODE_VAL_5",
+          "name": "Boundary Guard: !instructor.payoutSetupComplete || !instructor.bankDetails?.accountNumber [Source: server/routes/payout.js]",
+          "status": "PASSED",
+          "durationMs": 161,
+          "stepsExecuted": [
+            {
+              "action": "INJECT_BOUNDARY_PAYLOAD",
+              "selector": null,
+              "status": "SUCCESS"
+            },
+            {
+              "action": "EXPECT_RESPONSE_STATUS",
+              "selector": null,
+              "status": "SUCCESS"
+            }
+          ],
+          "healedCount": 0,
+          "failureDetails": null
+        }
+      ]
+    }
+  ],
+  "telemetry": {
+    "screenshots": [],
+    "videos": [],
+    "harNetworkLogs": [],
+    "consoleLogs": []
+  }
+}
